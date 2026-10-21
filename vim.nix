@@ -4,6 +4,9 @@
   programs.vim = {
     enable = true;
 
+    # Avoid broken GTK2 GUI build on macOS; retain full terminal features.
+    packageConfigurable = pkgs.vim-full.override { guiSupport = "none"; };
+
     plugins = with pkgs.vimPlugins; [
       nerdtree
     ];
