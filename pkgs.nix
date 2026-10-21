@@ -15,7 +15,7 @@
     zizmor
 
     # required by yt-dlp
-    ffmpeg-full
+    ffmpeg
 
     # Python
     uv
